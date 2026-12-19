@@ -8,11 +8,11 @@ Usually these languages have many in common:
 - AI / agentic native
 - faster than C/C++
 - safer than Rust
-- compile time better than Go
+- compile time is better than Go
 - metaprogramming is better than D
 - landing page is more important than any core features
 - core logic of the language is not there yet, but standard library already has JSON and HTTP/2
-- fancy features (albegraic types, effects, etc)
+- fancy features (linear types, effects, formal verification, proovable code etc)
 - and many more...
 
 # Languages
@@ -26,6 +26,16 @@ Usually these languages have many in common:
 [https://blood-lang.org](https://blood-lang.org)
 
 [github](https://github.com/anomalyco/blood)
+
+## Brass lang
+[https://brass-lang.github.io/brass/](https://brass-lang.github.io/brass/)
+
+[github](https://github.com/brass-lang/brass)
+
+## Chelis lang
+[https://chelis.ch](https://chelis.ch)
+
+[github](https://github.com/Chelis-Lang/chelis)
 
 ## Cinch lang
 [https://cinch.systems](https://cinch.systems)
@@ -47,6 +57,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/hlangdev/h-lang)
 
+## Hale lang
+[https://dark.coffee/hale/](https://dark.coffee/hale/)
+
+[github](https://github.com/hale-lang/hale)
+
 ## Janus lang
 [https://janus-lang.org/](https://janus-lang.org)
 
@@ -57,20 +72,30 @@ Usually these languages have many in common:
 
 [github](https://github.com/korulang/koru)
 
-## Maxon lang
-[https://maxon.dev](https://maxon.dev)
-
-[github](https://github.com/maxon-lang/maxon)
-
 ## Mage lang
 [https://nervosys.ai/blog/announcing-mage](https://nervosys.ai/blog/announcing-mage)
 
 [github](https://github.com/nervosys/MachineGenetics)
 
+## March lang
+[https://march-lang.org](https://march-lang.org)
+
+[github](https://github.com/march-language/march)
+
+## Maxon lang
+[https://maxon.dev](https://maxon.dev)
+
+[github](https://github.com/maxon-lang/maxon)
+
 ## MK lang
 [https://zerodayokay.github.io/Mk-Lang/](https://zerodayokay.github.io/Mk-Lang/)
 
 [github](https://github.com/zerodayokay/Mk-Lang)
+
+## Nutria lang
+[https://nutrialang.org](https://nutrialang.org)
+
+[github](https://github.com/nutria-lang/nutriac)
 
 ## Rattle lang
 [github](https://github.com/anthropics/rattle)
@@ -87,6 +112,11 @@ Usually these languages have many in common:
 
 ## Thera lang
 [github](https://github.com/thera-lang/thera)
+
+## U lang
+[https://ulanguage.org](https://ulanguage.org)
+
+[github](https://github.com/ULanguageOrg)
 
 ## Vx lang
 [https://vxlang.org](https://vxlang.org)
