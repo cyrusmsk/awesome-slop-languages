@@ -6,7 +6,8 @@ And it will be great to have an awesome list of it.
 Usually these languages have many in common:
 - released after 2025
 - AI / agentic native
-- faster than C/C++
+- faster than C++
+- more portable than C
 - safer than Rust
 - compile time is better than Go
 - metaprogramming is better than D
@@ -17,10 +18,12 @@ Usually these languages have many in common:
 
 # Languages
 
+## Alien lang
+
+[github](https://github.com/alienlang/alien)
+
 ## Astra lang
 [https://astra-lang.org/](https://astra-lang.org)
-
-[github]()
 
 ## Blood lang
 [https://blood-lang.org](https://blood-lang.org)
