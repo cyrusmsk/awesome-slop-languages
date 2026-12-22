@@ -75,6 +75,11 @@ Usually these languages have many in common:
 
 [git](https://git.sovereign-society.org/janus/janus-lang)
 
+## k1 lang
+[https://k1lang.org](https://k1lang.org)
+
+[github](https://github.com/kolemannix/k1)
+
 ## Koru lang
 [https://www.korulang.org](https://www.korulang.org)
 
