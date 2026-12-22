@@ -85,6 +85,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/kovalang-org/kova)
 
+## Kujo lang
+[https://kujolang.ai](https://kujolang.ai)
+
+[github](https://github.com/kujolang/kujo)
+
 ## Mage lang
 [https://nervosys.ai/blog/announcing-mage](https://nervosys.ai/blog/announcing-mage)
 
