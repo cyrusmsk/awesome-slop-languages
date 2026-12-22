@@ -126,6 +126,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/vx-lang/Vx)
 
+## Zed lang
+[https://zedpl.org](https://zedpl.org)
+
+[github](https://github.com/ZedPL/zedc)
+
 ## Zero lang
 [https://zerolang.ai](https://zerolang.ai)
 
