@@ -55,6 +55,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/justrach/firelang)
 
+## Gig lang
+[https://gig-lang.org](https://gig-lang.org)
+
+[github](https://github.com/UBIDECO/gig)
+
 ## H lang
 [https://h-lang.dev](https://h-lang.dev)
 
