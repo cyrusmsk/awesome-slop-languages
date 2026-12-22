@@ -80,6 +80,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/korulang/koru)
 
+## Kova lang
+[https://kovalang.org](https://kovalang.org)
+
+[github](https://github.com/kovalang-org/kova)
+
 ## Mage lang
 [https://nervosys.ai/blog/announcing-mage](https://nervosys.ai/blog/announcing-mage)
 
