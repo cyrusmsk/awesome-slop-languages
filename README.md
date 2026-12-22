@@ -133,6 +133,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/david-andrew/sloppy-lang)
 
+## Sweat lang
+[https://sweat.sh](https://sweat.sh)
+
+[github](https://github.com/taserob/sweat-lang)
+
 ## Thera lang
 [github](https://github.com/thera-lang/thera)
 
