@@ -25,6 +25,11 @@ Usually these languages have many in common:
 ## Astra lang
 [https://astra-lang.org/](https://astra-lang.org)
 
+## Bend lang
+[https://bend-lang.com](https://bend-lang.com)
+
+[github](https://github.com/bendlang/bend)
+
 ## Blood lang
 [https://blood-lang.org](https://blood-lang.org)
 
@@ -49,6 +54,12 @@ Usually these languages have many in common:
 [https://cleverlang.org](https://cleverlang.org)
 
 [github](https://github.com/cleverlang/cleverlang)
+
+
+## Ent lang
+[https://mzaks.github.io/ent-lang/](https://mzaks.github.io/ent-lang/)
+
+[github](https://github.com/mzaks/ent-lang)
 
 ## Fire lang
 [https://firelang.si](https://firelang.si)
@@ -110,6 +121,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/maxon-lang/maxon)
 
+## Mech lang
+[https://mech-lang.org](https://mech-lang.org)
+
+[github](https://github.com/mech-lang/mech)
+
 ## MK lang
 [https://zerodayokay.github.io/Mk-Lang/](https://zerodayokay.github.io/Mk-Lang/)
 
@@ -119,6 +135,11 @@ Usually these languages have many in common:
 [https://nutrialang.org](https://nutrialang.org)
 
 [github](https://github.com/nutria-lang/nutriac)
+
+## Polar lang
+[https://polar-lang.vercel.app](https://polar-lang.vercel.app)
+
+[github](https://github.com/stepanvanzuriak/polar)
 
 ## Rattle lang
 [github](https://github.com/anthropics/rattle)
@@ -138,6 +159,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/taserob/sweat-lang)
 
+## Telos lang
+[https://telos.just-be.dev](https://telos.just-be.dev)
+
+[github](https://github.com/just-be-dev/telos)
+
 ## Thera lang
 [github](https://github.com/thera-lang/thera)
 
@@ -150,6 +176,11 @@ Usually these languages have many in common:
 [https://vxlang.org](https://vxlang.org)
 
 [github](https://github.com/vx-lang/Vx)
+
+## Weir lang
+[https://weir-lang.org](https://weir-lang.org)
+
+[github](https://github.com/weir-lang/weir)
 
 ## Zed lang
 [https://zedpl.org](https://zedpl.org)
