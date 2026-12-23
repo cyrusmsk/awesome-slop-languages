@@ -76,6 +76,11 @@ Usually these languages have many in common:
 
 [github](https://github.com/hlangdev/h-lang)
 
+## Iyi lang
+[https://iyi.dev](https://iyi.dev)
+
+[github](https://github.com/iyilang/iyi)
+
 ## Hale lang
 [https://dark.coffee/hale/](https://dark.coffee/hale/)
 
